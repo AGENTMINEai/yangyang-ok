@@ -1,0 +1,19 @@
+{
+  "name": "羊羊OK #001 · 韭菜传家宝",
+  "description": "传了三代，终于传到了韭菜本人手里。\n\n羊羊OK · 金镜羊 Golden Goat | 第一季 — 独立创作的币圈幽默系列，使用 AI 辅助绘制，无意表示 OKX 官方合作或背书。",
+  "image": "https://cdn.jsdelivr.net/gh/AGENTMINEai/yangyang-ok@master/images/001.png",
+  "attributes": [
+    {
+      "trait_type": "系列",
+      "value": "金镜羊 Golden Goat | 第一季"
+    },
+    {
+      "trait_type": "编号",
+      "value": "001"
+    },
+    {
+      "trait_type": "标题",
+      "value": "韭菜传家宝"
+    }
+  ]
+}

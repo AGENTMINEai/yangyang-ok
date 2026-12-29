@@ -1,0 +1,19 @@
+{
+  "name": "羊羊OK #004 · 物理锁仓",
+  "description": "手和币冻在一起，解锁时间取决于室温。\n\n羊羊OK · 金镜羊 Golden Goat | 第一季 — 独立创作的币圈幽默系列，使用 AI 辅助绘制，无意表示 OKX 官方合作或背书。",
+  "image": "https://cdn.jsdelivr.net/gh/AGENTMINEai/yangyang-ok@master/images/004.png",
+  "attributes": [
+    {
+      "trait_type": "系列",
+      "value": "金镜羊 Golden Goat | 第一季"
+    },
+    {
+      "trait_type": "编号",
+      "value": "004"
+    },
+    {
+      "trait_type": "标题",
+      "value": "物理锁仓"
+    }
+  ]
+}
